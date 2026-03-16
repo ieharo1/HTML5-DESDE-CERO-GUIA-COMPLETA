@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 desde Cero - Guía Completa</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <span class="logo-icon">🌐</span>
+                    <span class="logo-text">HTML5 desde Cero</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#que-es">¿Qué es?</a></li>
+                    <li><a href="#arquitectura">Arquitectura</a></li>
+                    <li><a href="#temas">Temas</a></li>
+                    <li><a href="#ejemplos">Ejemplos</a></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h1>HTML5 desde Cero</h1>
+            <p class="hero-subtitle">Guía completa para aprender HTML5 desde fundamentos hasta conceptos avanzados.</p>
+            <div class="hero-buttons">
+                <a href="#que-es" class="btn btn-primary">Comenzar</a>
+                <a href="#ejemplos" class="btn btn-secondary">Ver ejemplos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ¿Qué es HTML5? -->
+    <section id="que-es" class="section">
+        <div class="container">
+            <h2>¿Qué es HTML5?</h2>
+            <div class="content-grid">
+                <div class="content-card">
+                    <div class="card-icon">📄</div>
+                    <h3>Lenguaje de Marcado</h3>
+                    <p>HTML5 es la quinta versión del lenguaje de marcado de hipertexto, el estándar para crear páginas y aplicaciones web.</p>
+                </div>
+                <div class="content-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Para Qué Sirve</h3>
+                    <p>Estructurar contenido web, crear documentos semánticos, integrar multimedia y desarrollar aplicaciones web interactivas.</p>
+                </div>
+                <div class="content-card">
+                    <div class="card-icon">🔧</div>
+                    <h3>Características Principales</h3>
+                    <p>Elementos semánticos, multimedia nativa, APIs avanzadas, formularios mejorados, almacenamiento local y gráficos.</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h4>💡 ¿Sabías qué?</h4>
+                <p>HTML5 fue lanzado oficialmente en 2014 por el W3C. Introdujo elementos semánticos como &lt;header&gt;, &lt;nav&gt;, &lt;article&gt; y eliminó etiquetas obsoletas como &lt;font&gt; y &lt;center&gt;.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Arquitectura -->
+    <section id="arquitectura" class="section section-alt">
+        <div class="container">
+            <h2>Estructura de HTML5</h2>
+            <p class="section-intro">HTML5 introduce una estructura semántica clara que mejora la accesibilidad y el SEO de las páginas web.</p>
+
+            <div class="architecture-diagram">
+                <div class="arch-layer">
+                    <h4>&lt;!DOCTYPE html&gt;</h4>
+                    <p>Declaración del tipo de documento</p>
+                </div>
+                <div class="arch-arrow">⬇️</div>
+                <div class="arch-layer">
+                    <h4>&lt;html&gt;</h4>
+                    <p>Elemento raíz del documento</p>
+                </div>
+                <div class="arch-arrow">⬇️</div>
+                <div class="arch-layer">
+                    <h4>&lt;head&gt; + &lt;body&gt;</h4>
+                    <p>Metadatos y contenido visible</p>
+                </div>
+                <div class="arch-arrow">⬇️</div>
+                <div class="arch-layer">
+                    <h4>Elementos Semánticos</h4>
+                    <p>header, nav, main, article, section, footer</p>
+                </div>
+            </div>
+
+            <div class="components-grid">
+                <div class="component-card">
+                    <h4>📊 Elementos Semánticos</h4>
+                    <ul>
+                        <li>&lt;header&gt; - Encabezado de página</li>
+                        <li>&lt;nav&gt; - Navegación principal</li>
+                        <li>&lt;main&gt; - Contenido principal</li>
+                        <li>&lt;article&gt; - Contenido independiente</li>
+                    </ul>
+                </div>
+                <div class="component-card">
+                    <h4>💾 Multimedia Nativa</h4>
+                    <ul>
+                        <li>&lt;audio&gt; - Reproductor de audio</li>
+                        <li>&lt;video&gt; - Reproductor de video</li>
+                        <li>&lt;source&gt; - Fuentes multimedia</li>
+                        <li>&lt;track&gt; - Subtítulos y captions</li>
+                    </ul>
+                </div>
+                <div class="component-card">
+                    <h4>🔒 Nuevas APIs</h4>
+                    <ul>
+                        <li>LocalStorage / SessionStorage</li>
+                        <li>Geolocation API</li>
+                        <li>Canvas y SVG</li>
+                        <li>Web Workers</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Temas -->
+    <section id="temas" class="section">
+        <div class="container">
+            <h2>Contenido del Curso</h2>
+            <div class="topics-grid">
+                <div class="topic-card" data-topic="1">
+                    <div class="topic-number">01</div>
+                    <h3>Introducción</h3>
+                    <p>Historia de HTML, evolución hacia HTML5 y configuración del entorno.</p>
+                    <a href="#" class="topic-link">Ver tema →</a>
+                </div>
+                <div class="topic-card" data-topic="2">
+                    <div class="topic-number">02</div>
+                    <h3>Instalación</h3>
+                    <p>Configuración de editores de código y navegadores para desarrollo web.</p>
+                    <a href="#" class="topic-link">Ver tema →</a>
+                </div>
+                <div class="topic-card" data-topic="3">
+                    <div class="topic-number">03</div>
+                    <h3>Conceptos básicos</h3>
+                    <p>Estructura del documento, etiquetas, atributos y elementos esenciales.</p>
+                    <a href="#" class="topic-link">Ver tema →</a>
+                </div>
+                <div class="topic-card" data-topic="4">
+                    <div class="topic-number">04</div>
+                    <h3>Ejemplos prácticos</h3>
+                    <p>Creación de páginas web completas con elementos semánticos y multimedia.</p>
+                    <a href="#" class="topic-link">Ver tema →</a>
+                </div>
+                <div class="topic-card" data-topic="5">
+                    <div class="topic-number">05</div>
+                    <h3>Buenas prácticas</h3>
+                    <p>Accesibilidad, SEO, validación y estándares del W3C.</p>
+                    <a href="#" class="topic-link">Ver tema →</a>
+                </div>
+                <div class="topic-card" data-topic="6">
+                    <div class="topic-number">06</div>
+                    <h3>Casos reales</h3>
+                    <p>Estructuras de sitios profesionales y patrones de diseño web.</p>
+                    <a href="#" class="topic-link">Ver tema →</a>
+                </div>
+                <div class="topic-card" data-topic="7">
+                    <div class="topic-number">07</div>
+                    <h3>Proyecto final</h3>
+                    <p>Desarrollo de un sitio web completo y responsive con HTML5.</p>
+                    <a href="#" class="topic-link">Ver tema →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ejemplos -->
+    <section id="ejemplos" class="section section-alt">
+        <div class="container">
+            <h2>Ejemplos de Código</h2>
+            <div class="examples-container">
+                <div class="example-card">
+                    <h4>Estructura Básica</h4>
+                    <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Mi Página&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hola Mundo&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+                <div class="example-card">
+                    <h4>Elementos Semánticos</h4>
+                    <pre><code class="language-html">&lt;header&gt;
+    &lt;nav&gt;...&lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;
+    &lt;article&gt;...&lt;/article&gt;
+    &lt;aside&gt;...&lt;/aside&gt;
+&lt;/main&gt;
+&lt;footer&gt;...&lt;/footer&gt;</code></pre>
+                </div>
+                <div class="example-card">
+                    <h4>Formulario HTML5</h4>
+                    <pre><code class="language-html">&lt;form&gt;
+    &lt;input type="email" required&gt;
+    &lt;input type="date"&gt;
+    &lt;input type="range" min="1" max="10"&gt;
+    &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+                </div>
+                <div class="example-card">
+                    <h4>Multimedia</h4>
+                    <pre><code class="language-html">&lt;video controls&gt;
+    &lt;source src="video.mp4"&gt;
+    Tu navegador no soporta video.
+&lt;/video&gt;
+&lt;audio controls&gt;
+    &lt;source src="audio.mp3"&gt;
+&lt;/audio&gt;</code></pre>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="#" class="btn btn-primary">Ver más ejemplos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>HTML5 desde Cero</h4>
+                    <p>Guía educativa completa para aprender HTML5 desde los fundamentos hasta conceptos avanzados.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#que-es">¿Qué es?</a></li>
+                        <li><a href="#temas">Temas</a></li>
+                        <li><a href="#ejemplos">Ejemplos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank">MDN HTML</a></li>
+                        <li><a href="https://www.w3.org/TR/html5/" target="_blank">W3C HTML5</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>👨‍💻 Desarrollado por <strong>Isaac Esteban Haro Torres</strong></p>
+                <p class="developer-info">Ingeniero en Sistemas · Full Stack · Automatización · Data</p>
+                <div class="developer-contact">
+                    <p>📧 Email: <a href="mailto:zackharo1@gmail.com">zackharo1@gmail.com</a></p>
+                    <p>💻 GitHub: <a href="https://github.com/ieharo1" target="_blank">github.com/ieharo1</a></p>
+                </div>
+                <p class="copyright">© 2026 Isaac Esteban Haro Torres - Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
