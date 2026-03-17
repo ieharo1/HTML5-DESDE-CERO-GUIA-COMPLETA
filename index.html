@@ -134,51 +134,790 @@
     </section>
 
     <!-- Temas -->
-    <section id="temas" class="section">
+    <section id="temas" class="topics">
         <div class="container">
-            <h2>Contenido del Curso</h2>
+            <h2>📖 Temas del Curso</h2>
+            <p class="topics-intro">Haz clic en cualquier tema para ver el contenido detallado</p>
+
             <div class="topics-grid">
-                <div class="topic-card" data-topic="1">
-                    <div class="topic-number">01</div>
-                    <h3>Introducción</h3>
-                    <p>Historia de HTML, evolución hacia HTML5 y configuración del entorno.</p>
-                    <a href="#" class="topic-link">Ver tema →</a>
+                <!-- Módulo 1 -->
+                <div class="topic-card" data-topic="topic1">
+                    <div class="topic-header">
+                        <span class="topic-icon">📌</span>
+                        <h3>Módulo 1: Fundamentos</h3>
+                    </div>
+                    <ul class="topic-list">
+                        <li><a href="#tema1-1">Introducción a HTML5</a></li>
+                        <li><a href="#tema1-2">Estructura del documento</a></li>
+                        <li><a href="#tema1-3">Elementos semánticos</a></li>
+                        <li><a href="#tema1-4">Atributos globales</a></li>
+                    </ul>
+                    <a href="#tema1-1" class="btn-topic">Ver tema →</a>
                 </div>
-                <div class="topic-card" data-topic="2">
-                    <div class="topic-number">02</div>
-                    <h3>Instalación</h3>
-                    <p>Configuración de editores de código y navegadores para desarrollo web.</p>
-                    <a href="#" class="topic-link">Ver tema →</a>
+
+                <!-- Módulo 2 -->
+                <div class="topic-card" data-topic="topic2">
+                    <div class="topic-header">
+                        <span class="topic-icon">⚙️</span>
+                        <h3>Módulo 2: Contenido</h3>
+                    </div>
+                    <ul class="topic-list">
+                        <li><a href="#tema2-1">Texto y tipografía</a></li>
+                        <li><a href="#tema2-2">Imágenes y multimedia</a></li>
+                        <li><a href="#tema2-3">Enlaces y navegación</a></li>
+                        <li><a href="#tema2-4">Tablas y listas</a></li>
+                    </ul>
+                    <a href="#tema2-1" class="btn-topic">Ver tema →</a>
                 </div>
-                <div class="topic-card" data-topic="3">
-                    <div class="topic-number">03</div>
-                    <h3>Conceptos básicos</h3>
-                    <p>Estructura del documento, etiquetas, atributos y elementos esenciales.</p>
-                    <a href="#" class="topic-link">Ver tema →</a>
+
+                <!-- Módulo 3 -->
+                <div class="topic-card" data-topic="topic3">
+                    <div class="topic-header">
+                        <span class="topic-icon">🚀</span>
+                        <h3>Módulo 3: Avanzado</h3>
+                    </div>
+                    <ul class="topic-list">
+                        <li><a href="#tema3-1">Formularios HTML5</a></li>
+                        <li><a href="#tema3-2">APIs del navegador</a></li>
+                        <li><a href="#tema3-3">Accesibilidad y SEO</a></li>
+                        <li><a href="#tema3-4">Proyecto final</a></li>
+                    </ul>
+                    <a href="#tema3-1" class="btn-topic">Ver tema →</a>
                 </div>
-                <div class="topic-card" data-topic="4">
-                    <div class="topic-number">04</div>
-                    <h3>Ejemplos prácticos</h3>
-                    <p>Creación de páginas web completas con elementos semánticos y multimedia.</p>
-                    <a href="#" class="topic-link">Ver tema →</a>
+            </div>
+
+            <!-- Contenido Detallado de Temas -->
+            <div class="topic-content" id="topic-content">
+                <!-- Tema 1-1 -->
+                <div class="content-detail" id="tema1-1">
+                    <h3>📌 Introducción a HTML5</h3>
+                    <div class="content-body">
+                        <p><strong>¿Qué es HTML5?</strong> HTML5 es la quinta y actual versión del lenguaje de marcado de hipertexto (HTML), el estándar para crear páginas y aplicaciones web. Fue publicado en octubre de 2014 por el World Wide Web Consortium (W3C).</p>
+
+                        <h4>Historia de HTML:</h4>
+                        <p>HTML fue creado por Tim Berners-Lee en 1991 en el CERN. Las versiones principales incluyen HTML 2.0 (1995), HTML 3.2 (1997), HTML 4.01 (1999), XHTML 1.0 (2000), y finalmente HTML5 (2014).</p>
+
+                        <h4>Novedades de HTML5:</h4>
+                        <ul>
+                            <li><strong>Elementos semánticos:</strong> header, nav, main, article, section, footer</li>
+                            <li><strong>Multimedia nativa:</strong> audio y video sin necesidad de plugins</li>
+                            <li><strong>Gráficos:</strong> Canvas y SVG integrados</li>
+                            <li><strong>Almacenamiento:</strong> LocalStorage y SessionStorage</li>
+                            <li><strong>Formularios mejorados:</strong> Nuevos tipos de input y validación</li>
+                        </ul>
+
+                        <div class="info-box">
+                            <strong>💡 Dato curioso:</strong> HTML5 eliminó varias etiquetas obsoletas como &lt;font&gt;, &lt;center&gt;, &lt;strike&gt; y &lt;marquee&gt;, promoviendo el uso de CSS para la presentación.
+                        </div>
+                    </div>
+                    <a href="#temas" class="btn btn-back">← Volver a temas</a>
                 </div>
-                <div class="topic-card" data-topic="5">
-                    <div class="topic-number">05</div>
-                    <h3>Buenas prácticas</h3>
-                    <p>Accesibilidad, SEO, validación y estándares del W3C.</p>
-                    <a href="#" class="topic-link">Ver tema →</a>
+
+                <!-- Tema 1-2 -->
+                <div class="content-detail" id="tema1-2">
+                    <h3>📄 Estructura del Documento</h3>
+                    <div class="content-body">
+                        <h4>Estructura Básica:</h4>
+                        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;meta name="description" content="Descripción de la página"&gt;
+    &lt;title&gt;Título de la Página&lt;/title&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;...&lt;/header&gt;
+    &lt;main&gt;...&lt;/main&gt;
+    &lt;footer&gt;...&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+                        <h4>Meta Tags Esenciales:</h4>
+                        <table class="info-table">
+                            <tr>
+                                <th>Meta Tag</th>
+                                <th>Propósito</th>
+                            </tr>
+                            <tr>
+                                <td><code>charset="UTF-8"</code></td>
+                                <td>Codificación de caracteres</td>
+                            </tr>
+                            <tr>
+                                <td><code>viewport</code></td>
+                                <td>Responsive design</td>
+                            </tr>
+                            <tr>
+                                <td><code>description</code></td>
+                                <td>Descripción para SEO</td>
+                            </tr>
+                            <tr>
+                                <td><code>author</code></td>
+                                <td>Autor de la página</td>
+                            </tr>
+                            <tr>
+                                <td><code>robots</code></td>
+                                <td>Indexación en buscadores</td>
+                            </tr>
+                        </table>
+
+                        <h4>DOCTYPE:</h4>
+                        <p><code>&lt;!DOCTYPE html&gt;</code> le dice al navegador que use el modo estándar de renderizado. Sin él, los navegadores pueden usar "quirks mode" que imita comportamientos antiguos.</p>
+                    </div>
+                    <a href="#temas" class="btn btn-back">← Volver a temas</a>
                 </div>
-                <div class="topic-card" data-topic="6">
-                    <div class="topic-number">06</div>
-                    <h3>Casos reales</h3>
-                    <p>Estructuras de sitios profesionales y patrones de diseño web.</p>
-                    <a href="#" class="topic-link">Ver tema →</a>
+
+                <!-- Tema 1-3 -->
+                <div class="content-detail" id="tema1-3">
+                    <h3>🏷️ Elementos Semánticos</h3>
+                    <div class="content-body">
+                        <h4>Estructura Semántica:</h4>
+                        <pre><code>&lt;body&gt;
+    &lt;header&gt;
+        &lt;nav&gt;...&lt;/nav&gt;
+    &lt;/header&gt;
+    
+    &lt;main&gt;
+        &lt;article&gt;
+            &lt;header&gt;
+                &lt;h1&gt;Título del artículo&lt;/h1&gt;
+                &lt;time datetime="2026-03-17"&gt;17 de Marzo, 2026&lt;/time&gt;
+            &lt;/header&gt;
+            &lt;section&gt;
+                &lt;h2&gt;Sección 1&lt;/h2&gt;
+                &lt;p&gt;Contenido...&lt;/p&gt;
+            &lt;/section&gt;
+        &lt;/article&gt;
+        
+        &lt;aside&gt;
+            &lt;h3&gt;Contenido relacionado&lt;/h3&gt;
+        &lt;/aside&gt;
+    &lt;/main&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;© 2026 Mi Sitio&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;</code></pre>
+
+                        <h4>Elementos Semánticos Principales:</h4>
+                        <ul>
+                            <li><code>&lt;header&gt;</code> - Encabezado de página o sección</li>
+                            <li><code>&lt;nav&gt;</code> - Navegación principal</li>
+                            <li><code>&lt;main&gt;</code> - Contenido principal (único por página)</li>
+                            <li><code>&lt;article&gt;</code> - Contenido independiente</li>
+                            <li><code>&lt;section&gt;</code> - Sección temática</li>
+                            <li><code>&lt;aside&gt;</code> - Contenido relacionado/tangencial</li>
+                            <li><code>&lt;footer&gt;</code> - Pie de página o sección</li>
+                        </ul>
+
+                        <div class="info-box">
+                            <strong>💡 Tip:</strong> La semántica mejora el SEO, la accesibilidad y la mantenibilidad del código. Los lectores de pantalla y motores de búsqueda dependen de ella.
+                        </div>
+                    </div>
+                    <a href="#temas" class="btn btn-back">← Volver a temas</a>
                 </div>
-                <div class="topic-card" data-topic="7">
-                    <div class="topic-number">07</div>
-                    <h3>Proyecto final</h3>
-                    <p>Desarrollo de un sitio web completo y responsive con HTML5.</p>
-                    <a href="#" class="topic-link">Ver tema →</a>
+
+                <!-- Tema 1-4 -->
+                <div class="content-detail" id="tema1-4">
+                    <h3>📐 Atributos Globales</h3>
+                    <div class="content-body">
+                        <h4>Atributos Más Usados:</h4>
+                        <pre><code>&lt;!-- ID único --&gt;
+&lt;div id="unico"&gt;&lt;/div&gt;
+
+&lt;!-- Clases para CSS/JS --&gt;
+&lt;div class="clase1 clase2"&gt;&lt;/div&gt;
+
+&lt;!-- Estilo inline (no recomendado) --&gt;
+&lt;div style="color: red;"&gt;&lt;/div&gt;
+
+&lt;!-- Título tooltip --&gt;
+&lt;button title="Haz clic aquí"&gt;Botón&lt;/button&gt;
+
+&lt;!-- Contenido editable --&gt;
+&lt;div contenteditable="true"&gt;Editame&lt;/div&gt;
+
+&lt;!-- Ocultar elemento --&gt;
+&lt;div hidden&gt;Oculto&lt;/div&gt;
+
+&lt;!-- Datos personalizados --&gt;
+&lt;div data-usuario="123" data-rol="admin"&gt;&lt;/div&gt;</code></pre>
+
+                        <h4>Atributos de Accesibilidad:</h4>
+                        <table class="info-table">
+                            <tr>
+                                <th>Atributo</th>
+                                <th>Descripción</th>
+                            </tr>
+                            <tr>
+                                <td><code>aria-label</code></td>
+                                <td>Etiqueta para lectores de pantalla</td>
+                            </tr>
+                            <tr>
+                                <td><code>aria-hidden</code></td>
+                                <td>Ocultar de lectores de pantalla</td>
+                            </tr>
+                            <tr>
+                                <td><code>role</code></td>
+                                <td>Define el rol del elemento</td>
+                            </tr>
+                            <tr>
+                                <td><code>tabindex</code></td>
+                                <td>Orden de tabulación</td>
+                            </tr>
+                        </table>
+
+                        <h4>Data Attributes:</h4>
+                        <pre><code>&lt;div id="producto" data-id="123" data-categoria="electronica"&gt;&lt;/div&gt;
+
+&lt;script&gt;
+    const producto = document.getElementById('producto');
+    console.log(producto.dataset.id); // "123"
+    console.log(producto.dataset.categoria); // "electronica"
+&lt;/script&gt;</code></pre>
+                    </div>
+                    <a href="#temas" class="btn btn-back">← Volver a temas</a>
+                </div>
+
+                <!-- Tema 2-1 -->
+                <div class="content-detail" id="tema2-1">
+                    <h3>📝 Texto y Tipografía</h3>
+                    <div class="content-body">
+                        <h4>Encabezados:</h4>
+                        <pre><code>&lt;h1&gt;Título Principal (uno por página)&lt;/h1&gt;
+&lt;h2&gt;Subtítulo&lt;/h2&gt;
+&lt;h3&gt;Sección&lt;/h3&gt;
+&lt;h4&gt;Subsección&lt;/h4&gt;
+&lt;h5&gt;Apartado&lt;/h5&gt;
+&lt;h6&gt;Sub-apartado&lt;/h6&gt;</code></pre>
+
+                        <h4>Elementos de Texto:</h4>
+                        <pre><code>&lt;p&gt;Párrafo de texto.&lt;/p&gt;
+
+&lt;strong&gt;Texto importante (bold)&lt;/strong&gt;
+&lt;b&gt;Texto estilístico (bold)&lt;/b&gt;
+
+&lt;em&gt;Énfasis (italic)&lt;/em&gt;
+&lt;i&gt;Texto alternativo (italic)&lt;/i&gt;
+
+&lt;mark&gt;Texto resaltado&lt;/mark&gt;
+&lt;small&gt;Texto pequeño&lt;/small&gt;
+&lt;del&gt;Texto eliminado&lt;/del&gt;
+&lt;ins&gt;Texto insertado&lt;/ins&gt;
+
+&lt;sub&gt;Subíndice&lt;/sub&gt;
+&lt;sup&gt;Superíndice&lt;/sup&gt;
+
+&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;
+&lt;blockquote cite="url"&gt;Cita en bloque&lt;/blockquote&gt;
+&lt;q&gt;Cita inline&lt;/q&gt;
+&lt;cite&gt;Título de obra&lt;/cite&gt;
+&lt;code&gt;Código inline&lt;/code&gt;
+&lt;pre&gt;Texto preformateado&lt;/pre&gt;</code></pre>
+
+                        <h4>Listas:</h4>
+                        <pre><code>&lt;!-- Lista desordenada --&gt;
+&lt;ul&gt;
+    &lt;li&gt;Elemento 1&lt;/li&gt;
+    &lt;li&gt;Elemento 2&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;!-- Lista ordenada --&gt;
+&lt;ol&gt;
+    &lt;li&gt;Primer elemento&lt;/li&gt;
+    &lt;li&gt;Segundo elemento&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;!-- Lista de definición --&gt;
+&lt;dl&gt;
+    &lt;dt&gt;HTML&lt;/dt&gt;
+    &lt;dd&gt;Lenguaje de marcado&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+                    </div>
+                    <a href="#temas" class="btn btn-back">← Volver a temas</a>
+                </div>
+
+                <!-- Tema 2-2 -->
+                <div class="content-detail" id="tema2-2">
+                    <h3>🖼️ Imágenes y Multimedia</h3>
+                    <div class="content-body">
+                        <h4>Imágenes:</h4>
+                        <pre><code>&lt;!-- Imagen básica --&gt;
+&lt;img src="imagen.jpg" alt="Descripción" width="600" height="400"&gt;
+
+&lt;!-- Imagen responsive --&gt;
+&lt;img src="imagen.jpg" alt="Descripción" style="max-width: 100%; height: auto;"&gt;
+
+&lt;!-- Múltiples fuentes (srcset) --&gt;
+&lt;img src="imagen-800.jpg" 
+     alt="Descripción"
+     srcset="imagen-400.jpg 400w,
+             imagen-800.jpg 800w,
+             imagen-1200.jpg 1200w"
+     sizes="(max-width: 600px) 400px,
+            (max-width: 1000px) 800px,
+            1200px"&gt;
+
+&lt;!-- Picture element --&gt;
+&lt;picture&gt;
+    &lt;source media="(min-width: 800px)" srcset="grande.jpg"&gt;
+    &lt;source media="(min-width: 400px)" srcset="mediana.jpg"&gt;
+    &lt;img src="pequeña.jpg" alt="Descripción"&gt;
+&lt;/picture&gt;</code></pre>
+
+                        <h4>Video:</h4>
+                        <pre><code>&lt;video controls width="640" poster="thumbnail.jpg"&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+    &lt;source src="video.webm" type="video/webm"&gt;
+    &lt;track src="subtitulos.vtt" kind="subtitles" srclang="es"&gt;
+    Tu navegador no soporta video.
+&lt;/video&gt;</code></pre>
+
+                        <h4>Audio:</h4>
+                        <pre><code>&lt;audio controls&gt;
+    &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+    &lt;source src="audio.ogg" type="audio/ogg"&gt;
+    Tu navegador no soporta audio.
+&lt;/audio&gt;</code></pre>
+
+                        <div class="info-box">
+                            <strong>💡 Tip:</strong> Siempre incluye el atributo <code>alt</code> en las imágenes para accesibilidad y SEO.
+                        </div>
+                    </div>
+                    <a href="#temas" class="btn btn-back">← Volver a temas</a>
+                </div>
+
+                <!-- Tema 2-3 -->
+                <div class="content-detail" id="tema2-3">
+                    <h3>🔗 Enlaces y Navegación</h3>
+                    <div class="content-body">
+                        <h4>Tipos de Enlaces:</h4>
+                        <pre><code>&lt;!-- Enlace interno --&gt;
+&lt;a href="#seccion"&gt;Ir a sección&lt;/a&gt;
+
+&lt;!-- Enlace externo --&gt;
+&lt;a href="https://ejemplo.com" target="_blank" rel="noopener noreferrer"&gt;
+    Sitio externo
+&lt;/a&gt;
+
+&lt;!-- Enlace a email --&gt;
+&lt;a href="mailto:email@ejemplo.com"&gt;Enviar email&lt;/a&gt;
+
+&lt;!-- Enlace a teléfono --&gt;
+&lt;a href="tel:+1234567890"&gt;Llamar&lt;/a&gt;
+
+&lt;!-- Enlace a descarga --&gt;
+&lt;a href="archivo.pdf" download="nombre.pdf"&gt;Descargar&lt;/a&gt;
+
+&lt;!-- Enlace con ancla --&gt;
+&lt;a href="pagina.html#seccion"&gt;Sección en otra página&lt;/a&gt;</code></pre>
+
+                        <h4>Navegación:</h4>
+                        <pre><code>&lt;nav aria-label="Navegación principal"&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href="/" aria-current="page"&gt;Inicio&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="/about"&gt;Nosotros&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="/services"&gt;Servicios&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="/contact"&gt;Contacto&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;</code></pre>
+
+                        <h4>Atributos Importantes:</h4>
+                        <table class="info-table">
+                            <tr>
+                                <th>Atributo</th>
+                                <th>Descripción</th>
+                            </tr>
+                            <tr>
+                                <td><code>href</code></td>
+                                <td>URL de destino</td>
+                            </tr>
+                            <tr>
+                                <td><code>target</code></td>
+                                <td>Dónde abrir (_blank, _self, _parent)</td>
+                            </tr>
+                            <tr>
+                                <td><code>rel</code></td>
+                                <td>Relación (noopener, noreferrer, nofollow)</td>
+                            </tr>
+                            <tr>
+                                <td><code>download</code></td>
+                                <td>Forzar descarga</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <a href="#temas" class="btn btn-back">← Volver a temas</a>
+                </div>
+
+                <!-- Tema 2-4 -->
+                <div class="content-detail" id="tema2-4">
+                    <h3>📊 Tablas</h3>
+                    <div class="content-body">
+                        <h4>Tabla Básica:</h4>
+                        <pre><code>&lt;table&gt;
+    &lt;caption&gt;Lista de Usuarios&lt;/caption&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th scope="col"&gt;Nombre&lt;/th&gt;
+            &lt;th scope="col"&gt;Email&lt;/th&gt;
+            &lt;th scope="col"&gt;Rol&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Juan Pérez&lt;/td&gt;
+            &lt;td&gt;juan@email.com&lt;/td&gt;
+            &lt;td&gt;Admin&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;María García&lt;/td&gt;
+            &lt;td&gt;maria@email.com&lt;/td&gt;
+            &lt;td&gt;Usuario&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+    &lt;tfoot&gt;
+        &lt;tr&gt;
+            &lt;td colspan="3"&gt;Total: 2 usuarios&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tfoot&gt;
+&lt;/table&gt;</code></pre>
+
+                        <h4>Tabla Compleja (colspan/rowspan):</h4>
+                        <pre><code>&lt;table&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th rowspan="2"&gt;Producto&lt;/th&gt;
+            &lt;th colspan="2"&gt;Ventas&lt;/th&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;th&gt;2025&lt;/th&gt;
+            &lt;th&gt;2026&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Producto A&lt;/td&gt;
+            &lt;td&gt;100&lt;/td&gt;
+            &lt;td&gt;150&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+
+                        <div class="info-box">
+                            <strong>♿ Accesibilidad:</strong> Usa <code>scope="col"</code> o <code>scope="row"</code> en los <code>th</code> para ayudar a los lectores de pantalla.
+                        </div>
+                    </div>
+                    <a href="#temas" class="btn btn-back">← Volver a temas</a>
+                </div>
+
+                <!-- Tema 3-1 -->
+                <div class="content-detail" id="tema3-1">
+                    <h3>📋 Formularios HTML5</h3>
+                    <div class="content-body">
+                        <h4>Formulario Completo:</h4>
+                        <pre><code>&lt;form action="/submit" method="POST"&gt;
+    &lt;!-- Texto --&gt;
+    &lt;div&gt;
+        &lt;label for="nombre"&gt;Nombre:&lt;/label&gt;
+        &lt;input type="text" id="nombre" name="nombre" required 
+               minlength="2" maxlength="50" placeholder="Tu nombre"&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Email --&gt;
+    &lt;div&gt;
+        &lt;label for="email"&gt;Email:&lt;/label&gt;
+        &lt;input type="email" id="email" name="email" required 
+               multiple placeholder="nombre@ejemplo.com"&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Password --&gt;
+    &lt;div&gt;
+        &lt;label for="password"&gt;Contraseña:&lt;/label&gt;
+        &lt;input type="password" id="password" name="password" 
+               required minlength="8" pattern="[A-Za-z0-9]+"&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Número --&gt;
+    &lt;div&gt;
+        &lt;label for="edad"&gt;Edad:&lt;/label&gt;
+        &lt;input type="number" id="edad" name="edad" 
+               min="18" max="100" step="1"&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Fecha --&gt;
+    &lt;div&gt;
+        &lt;label for="fecha"&gt;Fecha de nacimiento:&lt;/label&gt;
+        &lt;input type="date" id="fecha" name="fecha"&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Select --&gt;
+    &lt;div&gt;
+        &lt;label for="pais"&gt;País:&lt;/label&gt;
+        &lt;select id="pais" name="pais" required&gt;
+            &lt;option value=""&gt;Selecciona...&lt;/option&gt;
+            &lt;option value="es"&gt;España&lt;/option&gt;
+            &lt;option value="mx"&gt;México&lt;/option&gt;
+        &lt;/select&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Radio --&gt;
+    &lt;fieldset&gt;
+        &lt;legend&gt;Género:&lt;/legend&gt;
+        &lt;label&gt;&lt;input type="radio" name="genero" value="m"&gt; Masculino&lt;/label&gt;
+        &lt;label&gt;&lt;input type="radio" name="genero" value="f"&gt; Femenino&lt;/label&gt;
+    &lt;/fieldset&gt;
+
+    &lt;!-- Checkbox --&gt;
+    &lt;div&gt;
+        &lt;label&gt;&lt;input type="checkbox" name="terminos" required&gt; 
+        Acepto los términos&lt;/label&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Textarea --&gt;
+    &lt;div&gt;
+        &lt;label for="mensaje"&gt;Mensaje:&lt;/label&gt;
+        &lt;textarea id="mensaje" name="mensaje" rows="5" 
+                  maxlength="500"&gt;&lt;/textarea&gt;
+    &lt;/div&gt;
+
+    &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+
+                        <h4>Nuevos Tipos de Input:</h4>
+                        <ul>
+                            <li><code>type="color"</code> - Selector de color</li>
+                            <li><code>type="range"</code> - Slider numérico</li>
+                            <li><code>type="search"</code> - Búsqueda</li>
+                            <li><code>type="tel"</code> - Teléfono</li>
+                            <li><code>type="url"</code> - URL</li>
+                            <li><code>type="datetime-local"</code> - Fecha y hora</li>
+                        </ul>
+                    </div>
+                    <a href="#temas" class="btn btn-back">← Volver a temas</a>
+                </div>
+
+                <!-- Tema 3-2 -->
+                <div class="content-detail" id="tema3-2">
+                    <h3>🔌 APIs del Navegador</h3>
+                    <div class="content-body">
+                        <h4>LocalStorage y SessionStorage:</h4>
+                        <pre><code>// LocalStorage (persistente)
+localStorage.setItem('usuario', 'Juan');
+const usuario = localStorage.getItem('usuario');
+localStorage.removeItem('usuario');
+localStorage.clear();
+
+// SessionStorage (sesión)
+sessionStorage.setItem('token', 'abc123');
+const token = sessionStorage.getItem('token');
+
+// Almacenar objetos
+const datos = { nombre: 'Juan', edad: 30 };
+localStorage.setItem('datos', JSON.stringify(datos));
+const datosGuardados = JSON.parse(localStorage.getItem('datos'));</code></pre>
+
+                        <h4>Geolocation API:</h4>
+                        <pre><code>// Obtener ubicación
+navigator.geolocation.getCurrentPosition(
+    (position) => {
+        console.log('Lat:', position.coords.latitude);
+        console.log('Lng:', position.coords.longitude);
+    },
+    (error) => console.error(error)
+);
+
+// Watch position
+const watchId = navigator.geolocation.watchPosition(
+    (position) => console.log(position.coords)
+);
+
+// Clear watch
+navigator.geolocation.clearWatch(watchId);</code></pre>
+
+                        <h4>Canvas API:</h4>
+                        <pre><code>&lt;canvas id="miCanvas" width="400" height="300"&gt;&lt;/canvas&gt;
+
+&lt;script&gt;
+    const canvas = document.getElementById('miCanvas');
+    const ctx = canvas.getContext('2d');
+
+    // Dibujar rectángulo
+    ctx.fillStyle = 'blue';
+    ctx.fillRect(50, 50, 100, 100);
+
+    // Dibujar línea
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.lineTo(200, 200);
+    ctx.stroke();
+
+    // Dibujar círculo
+    ctx.beginPath();
+    ctx.arc(300, 150, 50, 0, Math.PI * 2);
+    ctx.fill();
+&lt;/script&gt;</code></pre>
+
+                        <h4>Drag and Drop API:</h4>
+                        <pre><code>&lt;div draggable="true" id="draggable"&gt;Arrástrame&lt;/div&gt;
+&lt;div id="dropzone"&gt;Suelta aquí&lt;/div&gt;
+
+&lt;script&gt;
+    const draggable = document.getElementById('draggable');
+    const dropzone = document.getElementById('dropzone');
+
+    draggable.addEventListener('dragstart', (e) => {
+        e.dataTransfer.setData('text/plain', e.target.id);
+    });
+
+    dropzone.addEventListener('dragover', (e) => {
+        e.preventDefault();
+    });
+
+    dropzone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        const id = e.dataTransfer.getData('text/plain');
+        e.target.appendChild(document.getElementById(id));
+    });
+&lt;/script&gt;</code></pre>
+                    </div>
+                    <a href="#temas" class="btn btn-back">← Volver a temas</a>
+                </div>
+
+                <!-- Tema 3-3 -->
+                <div class="content-detail" id="tema3-3">
+                    <h3>♿ Accesibilidad y SEO</h3>
+                    <div class="content-body">
+                        <h4>Accesibilidad (a11y):</h4>
+                        <pre><code>&lt;!-- Skip link --&gt;
+&lt;a href="#main" class="skip-link"&gt;Saltar al contenido&lt;/a&gt;
+
+&lt;!-- Landmarks --&gt;
+&lt;header role="banner"&gt;...&lt;/header&gt;
+&lt;nav role="navigation"&gt;...&lt;/nav&gt;
+&lt;main role="main" id="main"&gt;...&lt;/main&gt;
+&lt;aside role="complementary"&gt;...&lt;/aside&gt;
+&lt;footer role="contentinfo"&gt;...&lt;/footer&gt;
+
+&lt;!-- ARIA attributes --&gt;
+&lt;button aria-label="Cerrar menú" aria-expanded="false"&gt;
+    ☰
+&lt;/button&gt;
+
+&lt;div role="alert" aria-live="polite"&gt;
+    Mensaje importante
+&lt;/div&gt;
+
+&lt;!-- Focus management --&gt;
+&lt;input type="text" aria-describedby="help-text"&gt;
+&lt;span id="help-text"&gt;Formato: DD/MM/AAAA&lt;/span&gt;</code></pre>
+
+                        <h4>SEO Básico:</h4>
+                        <pre><code>&lt;head&gt;
+    &lt;title&gt;Título único y descriptivo (50-60 chars)&lt;/title&gt;
+    &lt;meta name="description" content="Descripción atractiva (150-160 chars)"&gt;
+    &lt;meta name="keywords" content="palabra1, palabra2, palabra3"&gt;
+    
+    &lt;!-- Open Graph para redes sociales --&gt;
+    &lt;meta property="og:title" content="Título"&gt;
+    &lt;meta property="og:description" content="Descripción"&gt;
+    &lt;meta property="og:image" content="imagen.jpg"&gt;
+    &lt;meta property="og:url" content="https://ejemplo.com"&gt;
+    
+    &lt;!-- Canonical URL --&gt;
+    &lt;link rel="canonical" href="https://ejemplo.com/pagina"&gt;
+    
+    &lt;!-- Favicon --&gt;
+    &lt;link rel="icon" href="favicon.ico" type="image/x-icon"&gt;
+&lt;/head&gt;</code></pre>
+
+                        <h4>Mejores Prácticas:</h4>
+                        <ul>
+                            <li>Usar encabezados en orden jerárquico (h1 → h6)</li>
+                            <li>Incluir texto alternativo en imágenes</li>
+                            <li>Asegurar contraste de colores adecuado</li>
+                            <li>Hacer el sitio navegable con teclado</li>
+                            <li>Usar HTML semántico correctamente</li>
+                        </ul>
+                    </div>
+                    <a href="#temas" class="btn btn-back">← Volver a temas</a>
+                </div>
+
+                <!-- Tema 3-4 -->
+                <div class="content-detail" id="tema3-4">
+                    <h3>🏆 Proyecto Final</h3>
+                    <div class="content-body">
+                        <h4>Sitio Web Completo:</h4>
+                        <p>Vamos a crear un sitio web completo utilizando todas las técnicas aprendidas:</p>
+
+                        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;meta name="description" content="Mi portafolio profesional"&gt;
+    &lt;title&gt;Mi Portafolio | Desarrollador Web&lt;/title&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;a href="#main" class="skip-link"&gt;Saltar al contenido&lt;/a&gt;
+    
+    &lt;header role="banner"&gt;
+        &lt;nav role="navigation" aria-label="Navegación principal"&gt;
+            &lt;a href="/" class="logo"&gt;Mi Logo&lt;/a&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="#inicio" aria-current="page"&gt;Inicio&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#proyectos"&gt;Proyectos&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#about"&gt;Sobre mí&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#contacto"&gt;Contacto&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+    
+    &lt;main id="main"&gt;
+        &lt;section id="inicio" aria-labelledby="hero-title"&gt;
+            &lt;h1 id="hero-title"&gt;Hola, soy Desarrollador Web&lt;/h1&gt;
+            &lt;p&gt;Especializado en crear experiencias digitales&lt;/p&gt;
+        &lt;/section&gt;
+        
+        &lt;section id="proyectos"&gt;
+            &lt;h2&gt;Mis Proyectos&lt;/h2&gt;
+            &lt;article&gt;
+                &lt;img src="proyecto1.jpg" alt="Captura del proyecto 1"&gt;
+                &lt;h3&gt;Proyecto 1&lt;/h3&gt;
+                &lt;p&gt;Descripción del proyecto...&lt;/p&gt;
+            &lt;/article&gt;
+        &lt;/section&gt;
+        
+        &lt;section id="contacto"&gt;
+            &lt;h2&gt;Contacto&lt;/h2&gt;
+            &lt;form action="/contacto" method="POST"&gt;
+                &lt;!-- Campos del formulario --&gt;
+            &lt;/form&gt;
+        &lt;/section&gt;
+    &lt;/main&gt;
+    
+    &lt;footer role="contentinfo"&gt;
+        &lt;p&gt;© 2026 Mi Portafolio&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+                        <h4>Componentes a incluir:</h4>
+                        <ul>
+                            <li>Header con navegación semántica</li>
+                            <li>Hero section con H1 único</li>
+                            <li>Sección de proyectos con articles</li>
+                            <li>Formulario de contacto con validación HTML5</li>
+                            <li>Footer con información de contacto</li>
+                            <li>Accesibilidad completa (ARIA, skip links)</li>
+                        </ul>
+
+                        <div class="info-box">
+                            <strong>🎯 Objetivo:</strong> Al completar este proyecto, dominarás HTML5 y podrás crear sitios web semánticos, accesibles y optimizados para SEO.
+                        </div>
+                    </div>
+                    <a href="#temas" class="btn btn-back">← Volver a temas</a>
                 </div>
             </div>
         </div>
